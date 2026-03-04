@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-health"
+version = "0.1.0"
+description = "CLI tool to scan repositories and generate a health report"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Repo Health" }]
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+repo-health = "repo_health.cli:main"
+
+[tool.setuptools]
+packages = ["repo_health"]
